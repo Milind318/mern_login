@@ -1,0 +1,39 @@
+.dashboard {
+  padding: 20px;
+}
+.student-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.student-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.student-form button {
+  background: #4cafef;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.student-table th, .student-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+.student-table th {
+  background: #f4f4f4;
+}
+.profile-card {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
